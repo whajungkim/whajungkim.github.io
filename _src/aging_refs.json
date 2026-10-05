@@ -1,0 +1,117 @@
+{
+ "rowe1987": {
+  "doi": "10.1126/science.3299702",
+  "year": 1987,
+  "text": "Rowe JW, Kahn RL. Human Aging: Usual and Successful. Science. 1987;237(4811):143–149. doi:10.1126/science.3299702"
+ },
+ "harman1981": {
+  "doi": "10.1073/pnas.78.11.7124",
+  "year": 1981,
+  "text": "Harman D. The aging process. Proc. Natl. Acad. Sci. U.S.A. 1981;78(11):7124–7128. doi:10.1073/pnas.78.11.7124"
+ },
+ "jones2015": {
+  "doi": "10.1111/acel.12349",
+  "year": 2015,
+  "text": "Jones MJ, Goodman SJ, Kobor MS. DNA methylation and healthy human aging. Aging Cell. 2015;14(6):924–932. doi:10.1111/acel.12349"
+ },
+ "geokas1990": {
+  "doi": "10.7326/0003-4819-113-6-455",
+  "year": 1990,
+  "text": "Geokas MC, Lakatta EG, Makinodan T, Timiras PS. The Aging Process. Ann Intern Med. 1990;113(6):455–466. doi:10.7326/0003-4819-113-6-455"
+ },
+ "ruby2018": {
+  "doi": "10.1534/genetics.118.301613",
+  "year": 2018,
+  "text": "Ruby JG, Wright KM, Rand KA, Kermany A, Noto K, Curtis D, et al. Estimates of the Heritability of Human Longevity Are Substantially Inflated due to Assortative Mating. Genetics. 2018;210(3):1109–1124. doi:10.1534/genetics.118.301613"
+ },
+ "bjelakovic2012": {
+  "doi": "10.1002/14651858.CD007176.pub2",
+  "year": 2012,
+  "text": "Bjelakovic G, Nikolova D, Gluud LL, Simonetti RG, Gluud C. Antioxidant supplements for prevention of mortality in healthy participants and patients with various diseases. Cochrane Database of Systematic Reviews. 2012;2012(3). doi:10.1002/14651858.CD007176.pub2"
+ },
+ "shen2024": {
+  "doi": "10.1038/s43587-024-00692-2",
+  "year": 2024,
+  "text": "Shen X, Wang C, Zhou X, Zhou W, Hornburg D, Wu S, et al. Nonlinear dynamics of multi-omics profiles during human aging. Nat Aging. 2024;4(11):1619–1634. doi:10.1038/s43587-024-00692-2"
+ },
+ "lehallier2019": {
+  "doi": "10.1038/s41591-019-0673-2",
+  "year": 2019,
+  "text": "Lehallier B, Gate D, Schaum N, Nanasi T, Lee SE, Yousef H, et al. Undulating changes in human plasma proteome profiles across the lifespan. Nat Med. 2019;25(12):1843–1850. doi:10.1038/s41591-019-0673-2"
+ },
+ "paluch2022": {
+  "doi": "10.1016/S2468-2667(21)00302-9",
+  "year": 2022,
+  "text": "Paluch AE, Bajpai S, Bassett DR, Carnethon MR, Ekelund U, Evenson KR, et al. Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. The Lancet Public Health. 2022;7(3):e219–e228. doi:10.1016/S2468-2667(21)00302-9"
+ },
+ "quach2017": {
+  "doi": "10.18632/aging.101168",
+  "year": 2017,
+  "text": "Quach A, Levine ME, Tanaka T, Lu AT, Chen BH, Ferrucci L, et al. Epigenetic clock analysis of diet, exercise, education, and lifestyle factors. Aging. 2017;9(2):419–446. doi:10.18632/aging.101168"
+ },
+ "leong2015": {
+  "doi": "10.1016/S0140-6736(14)62000-6",
+  "year": 2015,
+  "text": "Leong DP, Teo KK, Rangarajan S, Lopez-Jaramillo P, Avezum A, Orlandini A, et al. Prognostic value of grip strength: findings from the Prospective Urban Rural Epidemiology (PURE) study. The Lancet. 2015;386(9990):266–273. doi:10.1016/S0140-6736(14)62000-6"
+ },
+ "holt2015": {
+  "doi": "10.1177/1745691614568352",
+  "year": 2015,
+  "text": "Holt-Lunstad J, Smith TB, Baker M, Harris T, Stephenson D. Loneliness and Social Isolation as Risk Factors for Mortality. Perspect Psychol Sci. 2015;10(2):227–237. doi:10.1177/1745691614568352"
+ },
+ "holt2010": {
+  "doi": "10.1371/journal.pmed.1000316",
+  "year": 2010,
+  "text": "Holt-Lunstad J, Smith TB, Layton JB. Social Relationships and Mortality Risk: A Meta-analytic Review. PLoS Med. 2010;7(7):e1000316. doi:10.1371/journal.pmed.1000316"
+ },
+ "cappuccio2010": {
+  "doi": "10.1093/sleep/33.5.585",
+  "year": 2010,
+  "text": "Cappuccio FP, D'Elia L, Strazzullo P, Miller MA. Sleep Duration and All-Cause Mortality: A Systematic Review and Meta-Analysis of Prospective Studies. Sleep. 2010;33(5):585–592. doi:10.1093/sleep/33.5.585"
+ },
+ "waziry2023": {
+  "doi": "10.1038/s43587-022-00357-y",
+  "year": 2023,
+  "text": "Waziry R, Ryan CP, Corcoran DL, Huffman KM, Kobor MS, Kothari M, et al. Effect of long-term caloric restriction on DNA methylation measures of biological aging in healthy adults from the CALERIE trial. Nat Aging. 2023. doi:10.1038/s43587-022-00357-y"
+ },
+ "shenhar2026": {
+  "doi": "10.1126/science.adz1187",
+  "year": 2026,
+  "text": "Shenhar B, Pridham G, De Oliveira TL, Raz N, Yang Y, Deelen J, et al. Heritability of intrinsic human life span is about 50% when confounding factors are addressed. Science. 2026;391(6784):504–510. doi:10.1126/science.adz1187"
+ },
+ "clarfield2003": {
+  "doi": "10.1001/archinte.163.18.2219",
+  "year": 2003,
+  "text": "Clarfield AM. The Decreasing Prevalence of Reversible Dementias. Arch Intern Med. 2003;163(18):2219. doi:10.1001/archinte.163.18.2219"
+ },
+ "avolio1985": {
+  "doi": "10.1161/01.cir.71.2.202",
+  "year": 1985,
+  "text": "Avolio AP, Deng FQ, Li WQ, Luo YF, Huang ZD, Xing LF, et al. Effects of aging on arterial distensibility in populations with high and low prevalence of hypertension: comparison between urban and rural communities in China. Circulation. 1985;71(2):202–210. doi:10.1161/01.cir.71.2.202"
+ },
+ "langer1976": {
+  "doi": "10.1037/0022-3514.34.2.191",
+  "year": 1976,
+  "text": "Langer EJ, Rodin J. The effects of choice and enhanced personal responsibility for the aged: A field experiment in an institutional setting. Journal of Personality and Social Psychology. 1976;34(2):191–198. doi:10.1037/0022-3514.34.2.191"
+ },
+ "avorn1982": {
+  "doi": "10.1111/j.1532-5415.1982.tb02839.x",
+  "year": 1982,
+  "text": "Avorn J, Langer E. Induced Disability in Nursing Home Patients: A Controlled Trial. J American Geriatrics Society. 1982;30(6):397–400. doi:10.1111/j.1532-5415.1982.tb02839.x"
+ },
+ "parkes1969": {
+  "doi": "10.1136/bmj.1.5646.740",
+  "year": 1969,
+  "text": "Parkes CM, Benjamin B, Fitzgerald RG. Broken Heart: A Statistical Study of Increased Mortality among Widowers. Br Med J. 1969;1(5646):740–743. doi:10.1136/bmj.1.5646.740"
+ },
+ "seals1984": {
+  "doi": "10.1152/jappl.1984.56.6.1521",
+  "year": 1984,
+  "text": "Seals DR, Hagberg JM, Allen WK, Hurley BF, Dalsky GP, Ehsani AA, et al. Glucose tolerance in young and older athletes and sedentary men. Journal of Applied Physiology. 1984;56(6):1521–1525. doi:10.1152/jappl.1984.56.6.1521"
+ },
+ "zavaroni1986": {
+  "doi": "10.1111/j.1532-5415.1986.tb04223.x",
+  "year": 1986,
+  "text": "Zavaroni I, Dall'Aglio E, Bruschi F, Bonora E, Alpi O, Pezzarossa A, et al. Effect of Age and Environmental Factors on Glucose Tolerance and Insulin Secretion in a Worker Population. J American Geriatrics Society. 1986;34(4):271–275. doi:10.1111/j.1532-5415.1986.tb04223.x"
+ }
+}
