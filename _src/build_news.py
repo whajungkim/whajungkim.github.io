@@ -1,11 +1,14 @@
 # 근거 방(/news/) 생성기 — 시사 편마다 "영상 속 다섯 가지"(설명란 그대로) + 원문 출처 링크 + 현재 상태.
-# 원본 = OneDrive\시사쇼츠_성장이_나를_지나친다 의 게시문안·대본 파일. 공개 시각 전 편은 화면에서 숨긴다(JS).
+# 원본 = 게시문안·대본 파일. 저장소의 _src/news_src/ 폴더가 있으면 거기서 읽고(클라우드에서도 빌드 가능),
+#        없으면 PC의 OneDrive\시사쇼츠_성장이_나를_지나친다 에서 읽는다. 공개 시각 전 편은 화면에서 숨긴다(JS).
 # 사용: python _src/build_news.py  → news/index.html
 import html, json, os, re
 from urllib.parse import urlparse
 
-SRC = r"C:\Users\user\OneDrive\시사쇼츠_성장이_나를_지나친다"
 HERE = os.path.dirname(os.path.abspath(__file__))
+REPO_SRC = os.path.join(HERE, "news_src")
+ONEDRIVE_SRC = r"C:\Users\user\OneDrive\시사쇼츠_성장이_나를_지나친다"
+SRC = REPO_SRC if os.path.isdir(REPO_SRC) else ONEDRIVE_SRC
 OUT = os.path.join(HERE, "..", "news", "index.html")
 CPTPP_STATUS = "CPTPP 가입은 아직 결정되지 않았습니다. 정부는 가입 여부를 미리 정하지 않고 의견 수렴과 추가 분석을 진행 중이며(2026.8.27 대외경제장관회의), 9월 28일 경제영향분석은 잠정치입니다."
 EP = [  # (id, 공개 시각 KST, 묶음, 제목, 파일, 상태 문장)
@@ -64,7 +67,10 @@ def links_of(s):
 
 eps = []
 for vid, pub, grp, title, f, status in EP:
-    s = open(os.path.join(SRC, f), encoding="utf-8").read()
+    path = os.path.join(SRC, f)
+    if not os.path.isfile(path):
+        raise SystemExit(f"원본 파일이 없습니다: {path}\n→ OneDrive 폴더의 같은 파일을 _src/news_src/{f} 로 복사하세요.")
+    s = open(path, encoding="utf-8").read()
     it, ln = items_of(s), links_of(s)
     assert len(it) == 5, (f, len(it))
     eps.append(dict(id=vid, pub=pub, grp=grp, title=title, items=it, links=ln, status=status))
